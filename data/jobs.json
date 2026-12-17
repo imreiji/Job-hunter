@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-17T15:10:10+00:00",
+ "updated": "2026-12-17T20:36:57+00:00",
  "jobs": [
+  {
+   "id": "radancy:yvr:104733234976",
+   "company": "Vancouver Airport Authority",
+   "title": "Airside Coordinator, Capital Projects",
+   "location": "Vancouver, British Columbia",
+   "url": "https://careers.yvr.ca/job/vancouver/airside-coordinator-capital-projects/38253/104733234976",
+   "apply_url": "https://careers.yvr.ca/job/vancouver/airside-coordinator-capital-projects/38253/104733234976",
+   "posted": null,
+   "country": "CA",
+   "role": "ground",
+   "first_seen": "2026-12-17T20:36:57+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
+   "active": true,
+   "evaluation": {
+    "score": 28,
+    "verdict": "weak",
+    "summary": "You have a strong aviation background and a Canadian open work permit, so you are legally able to work in BC, but this role is an airport-operations project coordination position rather than a flying job. You lack the required two years of recent airside or safety-critical industrial experience, and you do not hold a BC Class 5 licence or AVOP eligibility. Your logistics work and aviation training are relevant but fall short of the stated minimum.",
+    "met": [
+     "Canadian Open Work Permit (authorized to work in Canada)",
+     "Post-secondary education in progress (aviation/aeronautics related)",
+     "Transport Canada Category 1 medical and clean record",
+     "Aviation knowledge of airfield operations, CARs and safety procedures",
+     "Customer-facing, fast-paced logistics experience with product handling and loading",
+     "Strong English (ICAO Level 6); French not required"
+    ],
+    "missing": [
+     "Minimum two years recent experience in an airport airside or similar safety-critical industrial environment",
+     "Valid BC Class 5 driver's licence",
+     "Ability to obtain and maintain a D/A Airside Vehicle Operator Permit (AVOP)",
+     "Demonstrated experience leading and coordinating contractors and stakeholders on capital projects",
+     "Experience with Plans of Construction Operations, HIRAs and airside work plans",
+     "Microsoft 365 proficiency and Visio/Project/SharePoint/Adobe Illustrator experience",
+     "Completed degree (both programs still in progress)"
+    ],
+    "dealbreakers": [
+     "Two years of recent airside/safety-critical industrial experience is a stated minimum and is not met",
+     "No BC Class 5 driver's licence or AVOP eligibility"
+    ],
+    "profile_hash": "c639ef0a70bb",
+    "evaluated_at": "2026-12-17T20:51:46+00:00"
+   }
+  },
+  {
+   "id": "eluta:eluta:58c1dd159d6ce6706f9a3602bb806887",
+   "company": "Assiniboine Credit Union Ltd.",
+   "title": "Member Services Representative - Swan Lake / Pilot Mound Branch",
+   "location": "Swan Lake MB",
+   "url": "https://www.eluta.ca/spl/member-services-representative-swan-lake-pilot-mound-branch-58c1dd159d6ce6706f9a3602bb806887?imo=12",
+   "apply_url": "https://www.eluta.ca/spl/member-services-representative-swan-lake-pilot-mound-branch-58c1dd159d6ce6706f9a3602bb806887?imo=12",
+   "posted": null,
+   "role": "pilot",
+   "first_seen": "2026-12-17T20:36:57+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
+   "active": true,
+   "evaluation": {
+    "score": 12,
+    "verdict": "weak",
+    "summary": "This is a credit union member services role in rural Manitoba, not an aviation position, so your licences, ratings and flight hours are irrelevant to it. You do hold Canadian work authorization via an open work permit, but the posting gives no indication of requirements you clearly meet, and it is far outside your stated target roles. Treat this as a poor fit unless you are deliberately pursuing non-aviation work.",
+    "met": [
+     "Canadian Open Work Permit (authorized to work in Canada)",
+     "Customer-facing experience from distribution and delivery work",
+     "Fluent English"
+    ],
+    "missing": [
+     "No evidence of retail banking, credit union or financial services experience",
+     "No evidence of cash handling, lending or member-service skills",
+     "No indication of willingness to relocate to rural Manitoba (Swan Lake / Pilot Mound)",
+     "French not listed (asset in some Canadian service roles)",
+     "No driver's licence class stated for travel between branches"
+    ],
+    "dealbreakers": [
+     "Role is outside the candidate's aviation career track and target roles",
+     "No financial services or member services background to meet core job requirements"
+    ],
+    "profile_hash": "c639ef0a70bb",
+    "evaluated_at": "2026-12-17T20:51:48+00:00"
+   }
+  },
+  {
+   "id": "eluta:eluta:828fe7e0d323599ea8085f35e3227684",
+   "company": "Volatus Aerospace Inc.",
+   "title": "Pilot",
+   "location": "Edmonton AB",
+   "url": "https://www.eluta.ca/spl/pilot-828fe7e0d323599ea8085f35e3227684?imo=12",
+   "apply_url": "https://www.eluta.ca/spl/pilot-828fe7e0d323599ea8085f35e3227684?imo=12",
+   "posted": null,
+   "role": "pilot",
+   "first_seen": "2026-12-17T20:36:57+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
+   "active": true,
+   "evaluation": {
+    "score": 58,
+    "verdict": "possible",
+    "summary": "You hold a Transport Canada CPL with a Group 1 multi-engine IFR and a Category 1 medical, which covers the core licensing gates for a fixed-wing pipeline patrol pilot, and your open work permit lets you work in Canada. However, your 269.6 total hours and 20.3 multi-engine hours are well below what most 703/704 operators expect for a pilot seat, and the posting's observer/technician entry path means you would likely be screened on ramp and surveillance-technician suitability rather than flight time alone.",
+    "met": [
+     "Transport Canada Commercial Pilot Licence (Aeroplane, multi-engine land and single-engine sea)",
+     "Group 1 Multi-Engine Instrument Rating (IFR)",
+     "Transport Canada Category 1 medical, no restrictions",
+     "Restricted Radio Operator Certificate and ICAO English Level 6",
+     "Canadian Open Work Permit (authorized to work in Canada)",
+     "Multi-crew cooperation / CRM training (BE20 simulator)",
+     "Willing and available for ramp, ground handling and observer-type work",
+     "Based in Canada and available now"
+    ],
+    "missing": [
+     "Total flight time (269.6 h) is far below typical 703/704 pilot minimums (often 500-1000+ h)",
+     "Multi-engine time (20.3 h) is very low for multi-engine fixed-wing operations",
+     "No turbine aircraft time (0 h actual)",
+     "No type ratings",
+     "No prior pipeline patrol, aerial surveillance or charter operational experience",
+     "No aviation-specific work experience (only distribution/logistics)",
+     "No mention of a driver's licence or airside driving qualification",
+     "No mention of Transportation Security Clearance / RAIC eligibility",
+     "No stated willingness or ability to relocate to Edmonton AB"
+    ],
+    "dealbreakers": [],
+    "profile_hash": "c639ef0a70bb",
+    "evaluated_at": "2026-12-17T20:51:51+00:00"
+   }
+  },
   {
    "id": "ukg:menzies:6b916482-78fc-411f-ba70-ad4c01cd43b8",
    "company": "Menzies Aviation",
@@ -12,7 +132,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-17T15:10:10+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -308,7 +428,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-12-17T15:10:10+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -344,7 +464,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-17T06:02:56+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -380,7 +500,7 @@
    "posted": null,
    "role": "dispatch",
    "first_seen": "2026-12-17T06:02:56+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -418,7 +538,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-17T06:02:56+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 58,
@@ -457,7 +577,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-17T06:02:56+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -498,7 +618,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-16T21:11:21+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -539,7 +659,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 58,
@@ -576,7 +696,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -614,7 +734,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -653,7 +773,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -692,7 +812,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -730,7 +850,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -769,7 +889,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -808,7 +928,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-16T09:13:00+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -847,7 +967,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-15T19:37:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -891,7 +1011,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-15T19:37:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 30,
@@ -985,7 +1105,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-14T21:04:15+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 42,
@@ -1025,7 +1145,7 @@
    "role": "ground",
    "first_seen": "2026-12-14T21:04:15+00:00",
    "last_seen": "2026-12-17T15:10:10+00:00",
-   "active": true,
+   "active": false,
    "evaluation": {
     "score": 38,
     "verdict": "weak",
@@ -1053,7 +1173,8 @@
     ],
     "profile_hash": "c639ef0a70bb",
     "evaluated_at": "2026-12-14T21:09:23+00:00"
-   }
+   },
+   "closed_at": "2026-12-17T20:36:57+00:00"
   },
   {
    "id": "linkedin:linkedin:4500301984",
@@ -1103,7 +1224,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-14T21:04:15+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -1139,7 +1260,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-14T21:04:15+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -1405,7 +1526,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-12T01:36:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 38,
@@ -1447,7 +1568,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-12T01:36:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -1485,7 +1606,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-12T01:36:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -1525,7 +1646,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-12T01:36:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -1665,7 +1786,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-12T01:36:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -1702,7 +1823,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-12-12T01:36:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -1739,7 +1860,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -1778,7 +1899,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -1815,7 +1936,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -1853,7 +1974,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -1892,7 +2013,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -1935,7 +2056,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 45,
@@ -1981,7 +2102,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -2025,7 +2146,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -2066,7 +2187,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -2114,7 +2235,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -2161,7 +2282,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -2198,7 +2319,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -2360,7 +2481,7 @@
    "posted": null,
    "role": "dispatch",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 35,
@@ -2393,7 +2514,7 @@
    "posted": null,
    "role": "dispatch",
    "first_seen": "2026-12-11T05:56:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 30,
@@ -2433,7 +2554,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-10T08:52:48+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -2520,7 +2641,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-09T17:59:25+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -2606,7 +2727,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-09T01:54:51+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 20,
@@ -2706,7 +2827,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-08T15:38:01+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -2745,7 +2866,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-08T15:38:01+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -2821,7 +2942,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-08T02:13:59+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -2873,7 +2994,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-08T02:13:59+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -2925,7 +3046,7 @@
    "role": "ground",
    "first_seen": "2026-12-08T02:13:59+00:00",
    "last_seen": "2026-12-17T15:10:10+00:00",
-   "active": true,
+   "active": false,
    "evaluation": {
     "score": 35,
     "verdict": "weak",
@@ -2958,7 +3079,8 @@
     ],
     "profile_hash": "c639ef0a70bb",
     "evaluated_at": "2026-12-08T02:22:48+00:00"
-   }
+   },
+   "closed_at": "2026-12-17T20:36:57+00:00"
   },
   {
    "id": "radancy:yvr:104319997488",
@@ -2971,7 +3093,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-08T02:13:59+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -3259,7 +3381,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-04T23:19:10+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -3347,7 +3469,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-04T23:19:10+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -3424,7 +3546,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-04T01:11:25+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 45,
@@ -3665,7 +3787,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-12-04T01:11:25+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 20,
@@ -3708,7 +3830,7 @@
    "role": "pilot",
    "first_seen": "2026-12-04T01:11:25+00:00",
    "last_seen": "2026-12-17T15:10:10+00:00",
-   "active": true,
+   "active": false,
    "evaluation": {
     "score": 3,
     "verdict": "ineligible",
@@ -3740,7 +3862,8 @@
     ],
     "profile_hash": "c639ef0a70bb",
     "evaluated_at": "2026-12-04T01:14:25+00:00"
-   }
+   },
+   "closed_at": "2026-12-17T20:36:57+00:00"
   },
   {
    "id": "adp:pal:9202027126708_239",
@@ -3753,7 +3876,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-02T21:41:14+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -3792,7 +3915,7 @@
    "country": "CA",
    "role": "dispatch",
    "first_seen": "2026-12-02T21:41:14+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -3832,7 +3955,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-12-02T21:41:14+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -4072,7 +4195,7 @@
    "posted": null,
    "role": "dispatch",
    "first_seen": "2026-12-02T21:41:14+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -4110,7 +4233,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-01T22:46:31+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 38,
@@ -4308,7 +4431,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-12-01T22:46:31+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -4345,7 +4468,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-12-01T02:28:21+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -4502,7 +4625,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-12-01T02:28:21+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -4572,7 +4695,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-12-01T02:28:21+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -4607,7 +4730,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-12-01T02:28:21+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -4975,7 +5098,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-11-27T00:39:01+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -5168,7 +5291,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-11-27T00:39:01+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -5206,7 +5329,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-26T00:29:24+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -5323,7 +5446,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-11-26T00:29:24+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -5364,7 +5487,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-11-26T00:29:24+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -5536,7 +5659,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-11-25T14:31:53+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -5616,7 +5739,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-25T00:50:26+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 35,
@@ -5981,7 +6104,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-24T02:56:36+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -6020,7 +6143,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-24T02:56:36+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -6151,7 +6274,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-24T02:56:36+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -6310,7 +6433,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-11-23T14:49:57+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -6913,7 +7036,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-19T23:05:28+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -7234,7 +7357,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-19T01:53:57+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -7393,7 +7516,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-17T23:32:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -7692,7 +7815,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-17T02:58:13+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -7740,7 +7863,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-17T02:58:13+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -7787,7 +7910,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-17T02:58:13+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -7834,7 +7957,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-17T02:58:13+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -7880,7 +8003,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-17T02:58:13+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -7927,7 +8050,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-17T02:58:13+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -8863,7 +8986,7 @@
    "posted": null,
    "role": "dispatch",
    "first_seen": "2026-11-11T22:50:17+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 45,
@@ -9127,7 +9250,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-11-11T16:16:29+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -9361,7 +9484,7 @@
    "posted": null,
    "role": "dispatch",
    "first_seen": "2026-11-11T06:38:36+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -9526,7 +9649,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-10T21:50:05+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -10478,7 +10601,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-06T21:35:04+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -10597,7 +10720,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-06T15:58:54+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -11047,7 +11170,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-05T22:04:37+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -11126,7 +11249,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-05T22:04:37+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -11302,7 +11425,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-05T00:55:37+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -11344,7 +11467,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-05T00:55:37+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -11591,7 +11714,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-04T19:53:31+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -11631,7 +11754,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-11-04T19:53:31+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -12074,7 +12197,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-11-03T19:33:52+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -12197,7 +12320,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-11-03T19:33:52+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -12911,7 +13034,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-30T20:52:04+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -13276,7 +13399,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-29T21:12:44+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 55,
@@ -13315,7 +13438,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-29T21:12:44+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -13757,7 +13880,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-27T20:45:28+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -13802,7 +13925,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-27T20:45:28+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -13844,7 +13967,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-27T20:45:28+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -13883,7 +14006,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-27T20:45:28+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -14046,7 +14169,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-10-27T14:36:55+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -14319,7 +14442,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-26T04:56:21+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -14764,7 +14887,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-23T19:58:32+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -14803,7 +14926,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-23T19:58:32+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -15217,7 +15340,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-22T23:26:28+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -15259,7 +15382,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-22T23:26:28+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -15502,7 +15625,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-21T23:26:16+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -15537,7 +15660,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-21T23:26:16+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 45,
@@ -15576,7 +15699,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-21T23:26:16+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -15995,7 +16118,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-21T13:53:51+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -16164,7 +16287,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-10-21T13:53:51+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 35,
@@ -16776,7 +16899,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-19T21:07:44+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -17040,7 +17163,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-19T15:41:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -17082,7 +17205,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-19T15:41:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -17120,7 +17243,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-19T15:41:50+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -17691,7 +17814,7 @@
    "posted": null,
    "role": "ground",
    "first_seen": "2026-10-16T19:35:09+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -18378,7 +18501,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-14T23:18:13+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -18460,7 +18583,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-14T20:14:02+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -18507,7 +18630,7 @@
    "country": "CA",
    "role": "pilot",
    "first_seen": "2026-10-14T20:14:02+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -19770,7 +19893,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-12T18:00:25+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -20071,7 +20194,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-09T20:58:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -20931,7 +21054,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-07T21:20:53+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -21139,7 +21262,7 @@
    "country": "CA",
    "role": "ground",
    "first_seen": "2026-10-06T23:52:25+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 82,
@@ -22790,7 +22913,7 @@
    "posted": null,
    "role": "pilot",
    "first_seen": "2026-10-01T21:04:19+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -23395,7 +23518,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -23433,7 +23556,7 @@
    "posted": "2026-11-26",
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -23708,7 +23831,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -23795,7 +23918,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -23881,7 +24004,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -23918,7 +24041,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -23955,7 +24078,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -24029,7 +24152,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -24479,7 +24602,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T17:20:46+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -24854,7 +24977,7 @@
    "posted": "2026-02-13",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -24896,7 +25019,7 @@
    "posted": "2026-11-18",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25013,7 +25136,7 @@
    "posted": "2025-07-07",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -25058,7 +25181,7 @@
    "posted": "2026-11-18",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -25099,7 +25222,7 @@
    "posted": "2026-11-18",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -25142,7 +25265,7 @@
    "posted": "2026-11-11",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -25181,7 +25304,7 @@
    "posted": "2026-12-15",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -25220,7 +25343,7 @@
    "posted": "2026-11-13",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25259,7 +25382,7 @@
    "posted": "2026-11-11",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -25380,7 +25503,7 @@
    "posted": "2026-09-24",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25418,7 +25541,7 @@
    "posted": "2026-09-18",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -25537,7 +25660,7 @@
    "posted": "2026-09-10",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -25578,7 +25701,7 @@
    "posted": "2026-09-10",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -25616,7 +25739,7 @@
    "posted": "2026-09-10",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -25655,7 +25778,7 @@
    "posted": "2026-09-09",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25695,7 +25818,7 @@
    "posted": "2026-09-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25736,7 +25859,7 @@
    "posted": "2026-09-03",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25868,7 +25991,7 @@
    "posted": "2026-10-15",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25906,7 +26029,7 @@
    "posted": "2026-07-13",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -25946,7 +26069,7 @@
    "posted": "2026-04-03",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -25986,7 +26109,7 @@
    "posted": "2026-04-01",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -26024,7 +26147,7 @@
    "posted": "2026-04-01",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -26066,7 +26189,7 @@
    "posted": "2026-03-12",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -26461,7 +26584,7 @@
    "posted": "2026-12-09",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -26499,7 +26622,7 @@
    "posted": "2026-11-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -26620,7 +26743,7 @@
    "posted": "2026-11-16",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -26664,7 +26787,7 @@
    "posted": "2026-08-31",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -26791,7 +26914,7 @@
    "posted": "2026-11-20",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -26953,7 +27076,7 @@
    "posted": "2026-11-20",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 3,
@@ -26997,7 +27120,7 @@
    "posted": "2025-09-08",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -27232,7 +27355,7 @@
    "posted": "2026-09-08",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 35,
@@ -27275,7 +27398,7 @@
    "posted": "2026-12-03",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 42,
@@ -27318,7 +27441,7 @@
    "posted": "2026-04-14",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 78,
@@ -27356,7 +27479,7 @@
    "posted": "2026-04-09",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -27394,7 +27517,7 @@
    "posted": "2026-03-11",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -27435,7 +27558,7 @@
    "posted": "2026-01-09",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 22,
@@ -27476,7 +27599,7 @@
    "posted": "2026-01-05",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -27515,7 +27638,7 @@
    "posted": "2026-01-05",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 62,
@@ -27594,7 +27717,7 @@
    "posted": "2026-09-10",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -27966,7 +28089,7 @@
    "posted": "2026-05-20",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -28132,7 +28255,7 @@
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
    "last_seen": "2026-12-17T15:10:10+00:00",
-   "active": true,
+   "active": false,
    "evaluation": {
     "score": 25,
     "verdict": "ineligible",
@@ -28162,7 +28285,8 @@
     "evaluated_at": "2026-10-02T13:44:20+00:00"
    },
    "apply_url": "https://jobs.dayforcehcm.com/en-US/perimeteravi/All-Jobs/jobs/2630/apply",
-   "role": "pilot"
+   "role": "pilot",
+   "closed_at": "2026-12-17T20:36:57+00:00"
   },
   {
    "id": "dayforce:perimeter:118",
@@ -28215,7 +28339,7 @@
    "posted": "2026-12-17",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -28429,7 +28553,7 @@
    "posted": "2026-09-03",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -28758,7 +28882,7 @@
    "posted": "2026-07-07",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -29082,7 +29206,7 @@
    "posted": "2026-02-27",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -29128,7 +29252,7 @@
    "posted": "2025-12-09",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -29173,7 +29297,7 @@
    "posted": "2025-12-09",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -29224,7 +29348,7 @@
    "posted": "2025-12-09",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -29268,7 +29392,7 @@
    "posted": "2026-10-29",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -29340,7 +29464,7 @@
    "posted": "2026-08-11",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -29881,7 +30005,7 @@
    "posted": "2026-04-17",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -29929,7 +30053,7 @@
    "posted": "2026-09-25",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -29971,7 +30095,7 @@
    "posted": "2026-09-25",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -30013,7 +30137,7 @@
    "posted": "2026-08-11",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -30051,7 +30175,7 @@
    "posted": "2026-08-06",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -30094,7 +30218,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 3,
@@ -30140,7 +30264,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -30185,7 +30309,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -30233,7 +30357,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -30275,7 +30399,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 25,
@@ -30314,7 +30438,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -30360,7 +30484,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -30406,7 +30530,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -30450,7 +30574,7 @@
    "posted": "2026-08-04",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -30496,7 +30620,7 @@
    "posted": "2026-05-20",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -30537,7 +30661,7 @@
    "posted": "2026-04-30",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 45,
@@ -30574,7 +30698,7 @@
    "posted": "2024-10-31",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -30614,7 +30738,7 @@
    "posted": "2024-10-31",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -30652,7 +30776,7 @@
    "posted": "2024-10-30",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -30728,7 +30852,7 @@
    "posted": "2026-08-11",
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -30895,7 +31019,7 @@
    "posted": null,
    "country": "CA",
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -31077,7 +31201,7 @@
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50214436",
    "posted": null,
    "first_seen": "2026-10-01T15:23:11+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -31454,7 +31578,7 @@
    "url": "https://www.eluta.ca/spl/senior-baggage-handling-system-engineer-5a2ce8dbba317093c39ad8ebb82b9682?imo=12",
    "posted": null,
    "first_seen": "2026-10-01T15:06:22+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
@@ -31491,7 +31615,7 @@
    "url": "https://www.eluta.ca/spl/senior-engineer-baggage-handling-systems-c15d7b437a43c0e38d226354501a61d0?imo=12",
    "posted": null,
    "first_seen": "2026-10-01T15:06:22+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 5,
@@ -32161,7 +32285,7 @@
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209091",
    "posted": null,
    "first_seen": "2026-10-01T15:04:27+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -32197,7 +32321,7 @@
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50200447",
    "posted": null,
    "first_seen": "2026-10-01T15:04:27+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 72,
@@ -33463,7 +33587,7 @@
    "url": "https://www.eluta.ca/spl/stream-1%3A-engineering-test-pilot-fixed-wing-stream-2%3A-engineering-test-pilot-rotary-wing-c8d9e011e6a6772564aac1d33084005f?imo=12",
    "posted": null,
    "first_seen": "2026-10-01T15:04:27+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 12,
@@ -33636,7 +33760,7 @@
    "url": "https://www.eluta.ca/spl/c130j-pilot-sme-3f73004f445043976a2886f25b6dc159?imo=12",
    "posted": null,
    "first_seen": "2026-10-01T15:04:27+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 15,
@@ -33879,7 +34003,7 @@
    "url": "https://www.eluta.ca/spl/dispatcher-7dbcd967a9e4d5a00f429cf28432d8b2?imo=12",
    "posted": null,
    "first_seen": "2026-10-01T15:04:27+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 35,
@@ -33917,7 +34041,7 @@
    "url": "https://www.eluta.ca/spl/dispatchers-cc3f0ba8d461e9b99755607242a05665?imo=12",
    "posted": null,
    "first_seen": "2026-10-01T15:04:27+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 35,
@@ -34038,7 +34162,7 @@
    "url": "https://www.eluta.ca/spl/conception-d%C3%A9veloppement-et-analyse-des-lois-de-pilotage-flight-control-laws-9aad99f638f14a65f4ee50e3bb3b06d0?imo=12",
    "posted": null,
    "first_seen": "2026-10-01T15:04:27+00:00",
-   "last_seen": "2026-12-17T15:10:10+00:00",
+   "last_seen": "2026-12-17T20:36:57+00:00",
    "active": true,
    "evaluation": {
     "score": 8,
